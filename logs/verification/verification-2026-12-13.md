@@ -1,6 +1,6 @@
 
 # 服务商每日核验报告
-**核验时间：** 2026/12/13 00:49:04
+**核验时间：** 2026/12/13 23:52:55
 **总计服务商：** 28 个
 
 ## 📊 统计概览
@@ -12,26 +12,26 @@
 ## 📋 详细结果
 
 ### ✅ 正常服务商 (20)
-- AI PRO API: 106ms 
-- AILink: 779ms 
-- AITUNNEL: 385ms 
-- api-top.com: 564ms 
-- API2D: 94ms 
-- APINebula: 69ms 
-- BotHub: 1675ms 
-- Boxying: 221ms 
-- CCTQ: 62ms 
-- H API: 209ms 
-- LinksAPI: 887ms 
-- LMU AI · 灵眸: 1326ms 
-- Micu: 46ms 
-- Moacode: 366ms 
-- OpenAI-HK: 958ms 
-- PackyAPI: 119ms 
-- SSSAiCode: 60ms 
-- UU API: 646ms 
-- wawapi: 207ms 
-- 三头牛: 266ms 
+- AI PRO API: 268ms 
+- AILink: 1038ms 
+- AITUNNEL: 318ms 
+- api-top.com: 1339ms 
+- API2D: 86ms 
+- APINebula: 311ms 
+- BotHub: 1332ms 
+- Boxying: 422ms 
+- CCTQ: 262ms 
+- H API: 359ms 
+- LinksAPI: 945ms 
+- LMU AI · 灵眸: 1667ms 
+- Micu: 214ms 
+- Moacode: 635ms 
+- OpenAI-HK: 1322ms 
+- PackyAPI: 338ms 
+- SSSAiCode: 89ms 
+- UU API: 808ms 
+- wawapi: 345ms 
+- 三头牛: 766ms 
 
 
 
